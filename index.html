@@ -100,13 +100,33 @@
           </div>
         </article>
 
-        <article class="card">
-          <p class="num">02</p>
-          <h3>Apps</h3>
-          <p>Mobile apps for Android and iOS, designed and built from the
-          ground up. New releases are being worked on now and will be
-          announced here first.</p>
-          <p class="status">In development</p>
+        <article class="card card-expand" id="apps-card">
+          <div class="card-head">
+            <p class="num">02</p>
+            <h3><button class="card-toggle" type="button" aria-expanded="false" aria-controls="apps-drawer">Apps</button></h3>
+            <p>Mobile apps for Android and iOS, designed and built from the
+            ground up.</p>
+            <div class="card-foot">
+              <p class="status live">Live now</p>
+              <span class="toggle-hint" aria-hidden="true"><span class="toggle-count">1 live</span><span class="plus"></span></span>
+            </div>
+          </div>
+          <div class="drawer" id="apps-drawer">
+            <div class="drawer-inner">
+              <ul class="tool-list">
+                <li style="--i:0">
+                  <a class="tool" href="https://munchinmeals.com/">
+                    <span class="tool-text">
+                      <span class="tool-name">MunchinMeals</span>
+                      <span class="tool-desc">Homemade and local food near you. Find home cooks, bakers and caterers in your neighborhood.</span>
+                    </span>
+                    <span class="tool-url">munchinmeals.com</span>
+                    <span class="tool-arrow" aria-hidden="true">&#8599;</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
         </article>
       </div>
     </div>
